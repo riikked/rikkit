@@ -73,8 +73,7 @@ function Start-RikLoader([string]$Self) {
 
     Clear-Host
     Write-Host ''
-    Write-Host '    rik//kit' -ForegroundColor Magenta -NoNewline
-    Write-Host '   get rikked.' -ForegroundColor DarkMagenta
+    Write-Host '    rik//kit' -ForegroundColor Magenta
     Write-Host ''
 
     $files = $null
